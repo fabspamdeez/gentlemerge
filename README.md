@@ -3,4 +3,4 @@ temp project to try ruleset
 
 hello world
 
-may the conflict be with you
+may the conflict be behind you 
